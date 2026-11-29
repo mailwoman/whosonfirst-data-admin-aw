@@ -9,6 +9,18 @@
     "geom:bbox":"-70.03729,12.59995,-70.03729,12.59995",
     "geom:latitude":12.59995,
     "geom:longitude":-70.03729,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"Tibushi",
+    "gn:country_code":"AW",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11972408,
+    "gn:latitude":12.59995,
+    "gn:longitude":-70.03729,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Tibushi",
+    "gn:timezone":"America/Aruba",
     "iso:country":"AW",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85667489 (Aruba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11972408: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11972408"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895011116,
-    "wof:lastmodified":1795735238,
+    "wof:lastmodified":1795932342,
     "wof:name":"Tibushi",
     "wof:parent_id":85667489,
     "wof:placetype":"locality",
