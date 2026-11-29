@@ -9,7 +9,19 @@
     "geom:bbox":"-69.91439,12.47246,-69.91439,12.47246",
     "geom:latitude":12.47246,
     "geom:longitude":-69.91439,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"Butucu",
+    "gn:country_code":"AW",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3577256,
+    "gn:latitude":12.47246,
+    "gn:longitude":-69.91439,
+    "gn:modification_date":"2026-06-24",
+    "gn:name":"Butucu",
     "gn:population":14175,
+    "gn:timezone":"America/Aruba",
     "iso:country":"AW",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85667489 (Aruba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3577256: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3577256"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895011112,
-    "wof:lastmodified":1795735238,
+    "wof:lastmodified":1795932342,
     "wof:name":"Butucu",
     "wof:parent_id":85667489,
     "wof:placetype":"locality",
